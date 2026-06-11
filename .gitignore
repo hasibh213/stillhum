@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+
+# Excluded large asset (~101 MB, over GitHub's 100 MiB file limit).
+# To build with sound, place any long brown-noise WAV at this path.
+Stillhum/Resources/Sounds/brown_noise.wav
